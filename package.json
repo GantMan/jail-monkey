@@ -71,5 +71,8 @@
       "javaPackageName": "com.gantix.JailMonkey"
     }
   },
+  "swiftpmConfig": {
+    "name": "JailMonkey"
+  },
   "packageManager": "yarn@1.22.22"
 }
